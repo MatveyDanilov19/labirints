@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.png
+*.jpg
+*.jpeg
+*.gif
+test_maze.txt
